@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kit Net Rio Claro — Kitnets e studios para alugar</title>
+  <meta name="description" content="Locação de imóveis compactos e bem localizados em Rio Claro - SP.">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+  <h1>Kitnet Rio Claro</h1>
+  <h6>IMÓVEIS COMPACTOS &bull; PADRÃO SUPERIOR</h6>
+  </header>
+
+  <!-- FILTRO DE BAIRROS: o script.js cria aqui os botões (.thumb) com a foto de cada residencial -->
+  <nav class="bairros" id="bairros" aria-label="Filtrar por residencial"></nav>
+
+  <main>
+    <!-- CARROSSEL: o script.js cria aqui os cards (.card) dos imóveis -->
+    <div class="stage" id="stage"></div>
+
+    <!-- CONTROLES: seta anterior, contador "1 / 5 imóveis" e seta próxima -->
+    <div class="controles">
+      <button class="seta" data-mover="-1" aria-label="Anterior">&#10094;</button>
+      <span id="counter">0 / 0 imóveis</span>
+      <button class="seta" data-mover="1" aria-label="Próximo">&#10095;</button>
+    </div>
+  </main>
+
+  <!-- MODAL DE DETALHES: janela com galeria de fotos, specs e botão do WhatsApp.
+       O conteúdo (#modal-body) é preenchido pelo script.js ao clicar em "Detalhes" -->
+  <dialog id="modal">
+    <button class="fechar" data-fechar aria-label="Fechar">Fechar</button>
+    <div id="modal-body"></div>
+  </dialog>
+
+  <!-- LIGHTBOX: foto em tela cheia (abre ao clicar na foto do modal).
+       .lb-palco = foto grande com setas | #lb-miniaturas = mini carrossel (preenchido pelo script.js) -->
+  <dialog id="lightbox">
+    <button class="voltar">Voltar</button>
+    <div class="lb-palco">
+      <button class="nav prev" data-foto="-1" aria-label="Foto anterior">&#10094;</button>
+      <img id="lightbox-img" alt="">
+      <button class="nav next" data-foto="1" aria-label="Próxima foto">&#10095;</button>
+    </div>
+    <div class="lb-miniaturas" id="lb-miniaturas"></div>
+  </dialog>
+
+  <!-- RODAPÉ: 3 colunas (sobre, contato, documentos) + copyright -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h4>Kitnet Rio Claro.</h4>
+        <p>Locação de imóveis compactos e bem localizados.</p>
+      </div>
+      <div>
+        <h4>Contato.</h4>
+        <p>Telefone / WhatsApp: (19) 98171-0010</p>
+        <p>E-mail: kitnetrioclaro@gmail.com</p>
+      </div>
+      <div>
+        <h4>Downloads.</h4>
+        <!-- Botões .doc: abrem o PDF em outra aba (o caminho fica em data-url, sem href) -->
+        <button class="doc" data-url="Documentos/Cadastro-de-Locacao.pdf">Baixar Cadastro de Locação (PDF)</button>
+        <button class="doc" data-url="Documentos/Contrato-de-Locacao-Marrocos.pdf">Baixar Contrato de Locação — Marrocos (PDF)</button>
+      </div>
+    </div>
+    <!-- #ano é preenchido automaticamente com o ano atual pelo script.js -->
+    <p class="copyright">&copy; <span id="ano"></span> Kitnet Rio Claro. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

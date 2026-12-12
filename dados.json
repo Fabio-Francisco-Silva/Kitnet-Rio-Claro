@@ -1,0 +1,141 @@
+{
+  "whatsapp": "5519981710010",
+  "bairros": [
+    { "id": "M1", "label": "Residencial Marrocos 1", "capa": "Kits/M1/M1-Fachada.jpg" },
+    { "id": "M2", "label": "Residencial Marrocos 2", "capa": "Kits/M2/M2-Fachada.jpg" },
+    { "id": "M3", "label": "Resdencial Marrocos 3", "capa": "Kits/M3/M3-Fachada.jpg" },
+    { "id": "56", "label": "Resid. Jardim Karan", "capa": "Kits/56/56-Fachada.jpg" }
+  ],
+  "kitnets": [
+    {
+      "id": 1,
+      "slug": "M1",
+      "bairro": "M1",
+      "pasta": "M1",
+      "destaque": "GARAGEM + IPTU INCLUÍDOS",
+      "titulo": "Residencial Marrocos 1.",
+      "endereco": "Rua 10, 2910, Santana.",
+      "descricao": "Imóvel localizado em bairro bem estruturado, com sala e cozinha integrada, 2 dormitórios, área de serviço e garagem.",
+      "area": 42,
+      "valor": 1097.00,
+      "quartos": "2",
+      "banheiros": "1",
+      "garagem": "Sim",
+      "terreo": "Sim",
+      "disponivel": true,
+      "fotos": [
+        "M1-Estar.jpg",
+        "M1-Cozinha.jpg",
+        "M1-Geral.jpg",
+        "M1-Dormitório.jpg",
+        "M1-Banho.jpg",
+        "M1-Serviço.jpg",
+        "M1-Fachada.jpg",
+        "M1-Fachada-2.jpg",
+        "M1-Planta.jpeg"
+       
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "M2",
+      "bairro": "M2",
+      "pasta": "M2",
+      "destaque": "IPTU + ÁGUA INCLUÍDOS ",
+      "titulo": "Residencial Marrocos 2.",
+      "endereco": "Rua 11A, 431, Vila Alemã.",
+      "descricao": "Imóvel prático com excelente localização, com sala e cozinha integrada, 2 dormitórios, área de serviço (pav. térreo), garagem (opcional) e próximo ao campus da Unesp.",
+      "area": 36,
+      "valor": 950,
+      "quartos": "2",
+      "banheiros": "1",
+      "garagem": "100",
+      "terreo": "R$ 1050,00.",
+      "disponivel": true,
+      "fotos": [
+        "M2-Geral.jpg",
+        "M2-Estar-Superior.jpg",
+        "M2-Cozinha-Térreo.jpg",
+        "M2-Cozinha-Superior.jpg",
+        "M2-Hall 1.jpg",
+        "M2-Hall 2.jpg",
+        "M2-Geral.jpg",
+        "M2-Dormitório.jpg",
+        "M2-Banho.jpg",
+        "M2-Serviço.jpg",
+        "M2-Fachada.jpe",
+        "M2-Garagem.jpe",
+        "M2-Planta.jpeg",
+        "M2-Serviço.jpg"
+
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "M3",
+      "bairro": "M3",
+      "pasta": "M3",
+      "destaque": "ÁGUA + IPTU INCLUÍDOS",
+      "titulo": "Residencial Marrocos 3.",
+      "endereco": "Rua 8A, 330, Vila Alemã.",
+      "descricao": "Excelente Imóvel com sala e cozinha integrada, 2 dormitórios, área de serviço, garagem (opcional) e próximo ao campus da Unesp.",
+      "area": 39,
+      "valor": 1100,
+      "quartos": "2",
+      "banheiros": "1",
+      "garagem": "+125,00",
+      "terreo": "Sim",
+      "disponivel": true,
+      "fotos": [
+        "M3-Geral-1.jpg",
+        "M3-Geral-2.jpg",
+        "M3-Geral-3.jpg",
+        "M3-Geral-4.jpg",
+
+        "M3-Corredor-Esquerdo.jpg",
+        "M3-Corredor-Direito.jpg",
+
+        "M3-Dormitório-1.jpg",
+        "M3-Banho.jpg",
+        "M3-Serviço.jpg",
+        "M3-Fachada.jpg",
+        "M3-Fachada 2.jpg",
+        "M3-Fachada13.jpg",
+        "M3-Planta.jpeg"
+        ]
+    },
+      {
+      "id": 4,
+      "slug": "56",
+      "bairro": "56",
+      "pasta": "56",
+      "destaque": "IPTU + Garagem Incluído",
+      "titulo": "Residencial Jardim Karan.",
+      "endereco": "Av. 56, 150, Jardim Karan.",
+      "descricao": "Imóvel com ambientes amplos, sala de estar, 2 dormitórios, garagem, área de serviço e quintal coletivo.",
+      "area": 60,
+      "valor": 1340,
+      "quartos": "2",
+      "banheiros": "1",
+      "garagem": "Sim",
+      "terreo": "Sim",
+      "disponivel": true,
+      "fotos": [
+        "56-Geral.jpg",
+        "56-Estar.jpg",
+        "56-Estar-2.jpg",
+        "56-Dormitório-1.jpg",
+        "56-Dormitório-2.jpg",
+        "56-Cozinha.jpg",
+        "56-Banho.jpg",
+        "56-Serviço.jpg",
+        "56-Garagem-1.jpg",
+        "56-Garagem-2.jpg",
+        "56-Quintal.jpg",
+        "56-Fachada.jpg",
+        "56-Planta.jpg",
+        "56-Serviço.jpg"
+      ]
+    }
+  ]
+}
