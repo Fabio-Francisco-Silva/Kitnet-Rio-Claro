@@ -49,8 +49,8 @@
       "valor": 1043,
       "quartos": "2",
       "banheiros": "1",
-      "garagem": "126",
-      "terreo": "R$ 1043,00.",
+      "garagem": "+R$ 126",
+      "terreo": "R$ 1097,00.",
       "disponivel": true,
       "fotos": [
         "M2-Geral.jpg",
@@ -83,7 +83,7 @@
       "valor": 1295,
       "quartos": "2",
       "banheiros": "1",
-      "garagem": "+126,00",
+      "garagem": "+R$ 126,00",
       "terreo": "Sim",
       "disponivel": true,
       "fotos": [
